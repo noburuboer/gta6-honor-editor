@@ -1,0 +1,18 @@
+{
+  "schema": "vise.mod_package.v1",
+  "id": "honor-editor",
+  "name": "Honor Editor",
+  "description": "Pick Jason's and Lucia's criminal profile (GTA VI's honor system): Professional, Hardened, Violent, Psycho, Irredeemable or the game's own. The mod holds what you pick. F4 > Extensions & Custom Menus > Honor Editor.",
+  "version": "1.0.0",
+  "author": "noburu",
+  "type": "luau",
+  "target_build": "1.0.2.1",
+  "vise_abi": "1.1",
+  "files": [
+    "scripts/honor_editor.luau"
+  ],
+  "requires_libs": [
+    "menu_bridge"
+  ],
+  "hotkeys": {}
+}
