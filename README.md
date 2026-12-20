@@ -6,6 +6,10 @@
 
 <p align="center"><a href="https://github.com/noburuboer/gta6-honor-editor/releases/latest"><b>Download the latest release</b></a></p>
 
+<p align="center"><img src="assets/milestone-1000.png" alt="Thank you for 1,000 downloads" width="75%"></p>
+
+<p align="center"><sub>Thank you to everyone who downloaded it, starred it and told others. Found a bug or have an idea? <a href="https://github.com/noburuboer/gta6-honor-editor/issues">Open an issue</a> or message <b>noburu#5904</b> on Fluxer.</sub></p>
+
 ## What it does
 
 - In the VISE menu you pick a profile for **Jason** and for **Lucia**: Professional, Hardened, Violent, Psycho, Irredeemable, or the game's own.
