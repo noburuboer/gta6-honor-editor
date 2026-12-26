@@ -1,4 +1,4 @@
--- Honor Editor 1.1.0: pick Jason's and Lucia's criminal profile, GTA VI's
+-- Honor Editor 1.1.1: pick Jason's and Lucia's criminal profile, GTA VI's
 -- honor system, and the mod holds it: Professional, Hardened, Violent, Psycho,
 -- Irredeemable, or the game's own. Killing no longer changes a picked profile.
 -- A VISE Luau script for GTA VI 1.0.2.1.
@@ -9,7 +9,7 @@
 -- By noburu (Fluxer: noburu#5904). https://github.com/noburuboer/gta6-honor-editor
 
 local EDITION = "editor"
-local VERSION = "1.1.0"
+local VERSION = "1.1.1"
 
 -- Settings: what the mod starts with. The menu's choices, once used, win
 -- (they are remembered).
