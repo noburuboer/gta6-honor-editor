@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/noburuboer/gta6-honor-editor/releases/latest"><b>Download the latest release</b></a></p>
 
-<p align="center"><img src="assets/milestone-1500.png" alt="Thank you for 1,500 downloads" width="75%"></p>
+<p align="center"><img src="assets/milestone-2500.png" alt="Thank you for 2,500 downloads" width="75%"></p>
 
 <p align="center"><sub>Thank you to everyone who downloaded it, starred it and told others. If it helped you, a ⭐ on GitHub helps other players find it. Found a bug or have an idea? <a href="https://github.com/noburuboer/gta6-honor-editor/issues">Open an issue</a> or message <b>noburu#5904</b> on Fluxer.</sub></p>
 
