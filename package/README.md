@@ -33,6 +33,14 @@ Open **VISE Menu (Insert or F4) › Extensions & Custom Menus › Honor Editor**
 
 The settings at the top of the script set the starting picks. `test_tools = true` adds a page for checking which score shows which profile.
 
+## Hide the pop-ups
+
+The game still shows a small emoji on the right when you do something bad. It does not change a profile you picked: Honor Editor holds it.
+
+To hide it, open this in the game: **Settings › UI › HUD Notifications › Criminal Profile › Off**.
+
+## Uninstall
+
 To uninstall, delete the file. Your saves keep the profile the mod last held.
 
 By **noburu** (Fluxer: noburu#5904): https://github.com/noburuboer/gta6-honor-editor
